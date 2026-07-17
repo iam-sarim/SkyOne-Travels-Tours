@@ -4,7 +4,7 @@ export default function Terms() {
       <h1 className="font-display text-3xl font-semibold text-navy sm:text-4xl">
         Terms &amp; Conditions
       </h1>
-      <p className="mt-2 text-sm text-navy/50">Last updated: [Insert Date]</p>
+      <p className="mt-2 text-sm text-navy/50">Last updated: 18th July, 2026</p>
 
       <div className="mt-10 space-y-8 text-sm leading-relaxed text-navy/80">
         <section>
@@ -12,12 +12,12 @@ export default function Terms() {
             1. About Us
           </h2>
           <p className="mt-3">
-            This website is operated by{" "}
-            <strong>[Insert Legal Business Name]</strong>, trading as Sky One
-            Travel &amp; Tours, a registered travel agency with its registered
-            address at <strong>[Insert Registered Business Address]</strong>,
-            Peshawar, Pakistan. Our office address is [Insert Office Address if
-            different from registered address].
+            This website is operated by <strong>SkyOne Travels & Tours</strong>,
+            a registered travel agency with its registered address at{" "}
+            <strong>
+              FF-405, 1st Floor Deans Trade Center, Peshawar, Pakistan
+            </strong>
+            .
           </p>
         </section>
 
@@ -122,7 +122,9 @@ export default function Terms() {
             <li>Email: skyonetraveltours@gmail.com</li>
             <li>Phone: 091-5265033</li>
             <li>WhatsApp: 0333-0505980</li>
-            <li>Address: [Insert Full Office Address], Peshawar, Pakistan</li>
+            <li>
+              Address: FF-405, 1st Floor Deans Trade Center, Peshawar, Pakistan
+            </li>
           </ul>
         </section>
       </div>

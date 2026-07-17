@@ -4,7 +4,7 @@ export default function RefundPolicy() {
       <h1 className="font-display text-3xl font-semibold text-navy sm:text-4xl">
         Refund &amp; Cancellation Policy
       </h1>
-      <p className="mt-2 text-sm text-navy/50">Last updated: [Insert Date]</p>
+      <p className="mt-2 text-sm text-navy/50">Last updated: 18th July, 2026</p>
 
       <div className="mt-10 space-y-8 text-sm leading-relaxed text-navy/80">
         <section>
@@ -110,7 +110,9 @@ export default function RefundPolicy() {
             <li>Email: skyonetraveltours@gmail.com</li>
             <li>Phone: 091-5265033</li>
             <li>WhatsApp: 0333-0505980</li>
-            <li>Address: [Insert Full Office Address], Peshawar, Pakistan</li>
+            <li>
+              Address: FF-405, 1st Floor Deans Trade Center, Peshawar, Pakistan
+            </li>
           </ul>
         </section>
       </div>

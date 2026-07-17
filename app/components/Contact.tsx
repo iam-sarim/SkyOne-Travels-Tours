@@ -4,7 +4,7 @@ const CONTACT_DETAILS = [
   {
     icon: MapPin,
     label: "Office Address",
-    value: "[Insert Full Office Address], Peshawar, Pakistan",
+    value: "FF-405, 1st Floor Deans Trade Center, Peshawar, Pakistan",
   },
   {
     icon: Phone,

@@ -4,7 +4,7 @@ export default function PrivacyPolicy() {
       <h1 className="font-display text-3xl font-semibold text-navy sm:text-4xl">
         Privacy Policy
       </h1>
-      <p className="mt-2 text-sm text-navy/50">Last updated: [Insert Date]</p>
+      <p className="mt-2 text-sm text-navy/50">Last updated: 18th July, 2026</p>
 
       <div className="mt-10 space-y-8 text-sm leading-relaxed text-navy/80">
         <section>
@@ -12,8 +12,7 @@ export default function PrivacyPolicy() {
             1. Introduction
           </h2>
           <p className="mt-3">
-            Sky One Travel &amp; Tours (&quot;we&quot;, &quot;us&quot;, or
-            &quot;our&quot;) respects your privacy and is committed to
+            Sky One Travel &amp; Tours respects your privacy and is committed to
             protecting the personal information you share with us. This Privacy
             Policy explains what information we collect, how we use it, and the
             choices you have regarding your information.
@@ -108,7 +107,9 @@ export default function PrivacyPolicy() {
             <li>Email: skyonetraveltours@gmail.com</li>
             <li>Phone: 091-5265033</li>
             <li>WhatsApp: 0333-0505980</li>
-            <li>Address: [Insert Full Office Address], Peshawar, Pakistan</li>
+            <li>
+              Address: FF-405, 1st Floor Deans Trade Center, Peshawar, Pakistan
+            </li>
           </ul>
         </section>
       </div>
