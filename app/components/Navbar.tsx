@@ -162,7 +162,7 @@ export default function Navbar() {
         {/* Mobile menu toggle */}
         <button
           type="button"
-          className="relative z-[60] flex h-10 w-10 items-center justify-center rounded-full text-ivory transition-colors duration-300 hover:bg-ivory/10 md:hidden"
+          className="relative z-[100] flex h-10 w-10 items-center justify-center rounded-full text-ivory transition-colors duration-300 hover:bg-ivory/10 active:bg-ivory/20 touch-manipulation md:hidden"
           onClick={() => setIsOpen((prev) => !prev)}
           aria-label="Toggle menu"
           aria-expanded={isOpen}
@@ -184,7 +184,7 @@ export default function Navbar() {
 
       {/* Mobile nav overlay */}
       <div
-        className={`fixed inset-0 top-0 z-50 flex flex-col bg-navy/98 backdrop-blur-md transition-opacity duration-500 md:hidden ${
+        className={`fixed inset-0 top-0 z-[90] flex flex-col bg-navy/98 backdrop-blur-md transition-opacity duration-500 md:hidden ${
           isOpen
             ? "pointer-events-auto opacity-100"
             : "pointer-events-none opacity-0"
