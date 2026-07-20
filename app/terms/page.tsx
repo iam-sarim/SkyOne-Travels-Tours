@@ -127,6 +127,18 @@ export default function Terms() {
             </li>
           </ul>
         </section>
+        <section>
+          {/* <h2 className="font-display text-xl font-semibold text-navy">
+            8. Complaints
+          </h2> */}
+          <p className="mt-3">
+            • Theses terms and conditions shall be governed by and constructed
+            in accordance with the laws of the islamic republic of Pakistan. Any
+            dispute arising out of or relating to these terms & conditions or
+            the use of this website shall be subject to the exclusive
+            jurisdiction of the competent courts of islamabad, Pakistan.
+          </p>
+        </section>
       </div>
     </main>
   );
